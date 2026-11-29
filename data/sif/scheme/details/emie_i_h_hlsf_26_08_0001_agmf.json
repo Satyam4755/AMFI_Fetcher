@@ -1,0 +1,213 @@
+{
+    "sebi_code": "EMIE/I/H/HLSF/26/08/0001/AGMF",
+    "scheme_name": "Eminence Hybrid Long - Short Fund",
+    "fund_name": "Eminence Hybrid Long - Short Fund",
+    "scheme_type": "An interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.",
+    "fund_type": "An interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.",
+    "category": "Hybrid Long-Short Fund",
+    "riskometer_at_launch": "Risk Band Level 2",
+    "riskometer_as_on_date": "Risk Band Level 2",
+    "potential_risk_class": "Not applicable",
+    "scheme_objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies, special situations and fixed income investments.There is no assurance that the investment objective of the Investment strategy will be achieved.",
+    "face_value": "10",
+    "nfo_open_date": "2026-10-14",
+    "nfo_close_date": "2026-10-28",
+    "allotment_date": "2026-11-04",
+    "reopen_date": "2026-11-09",
+    "maturity_date": null,
+    "benchmark_tier_1": "Nifty 50 Hybrid Composite Debt 50:50 Index",
+    "benchmark_tier_2": "Not Applicable",
+    "asset_allocation": [
+        {
+            "allocation_type": "Equity and Equity-related instruments (including unhedged short exposure mentioned below)",
+            "minimum_percentage": 25,
+            "maximum_percentage": 75
+        },
+        {
+            "allocation_type": "Debt and Money Market Instruments(including unhedged short exposure mentioned below)",
+            "minimum_percentage": 25,
+            "maximum_percentage": 75
+        },
+        {
+            "allocation_type": "Units of InvITs",
+            "minimum_percentage": 0,
+            "maximum_percentage": 20
+        }
+    ],
+    "listing_details": "NSE",
+    "plans": {
+        "regular": {
+            "growth": [
+                {
+                    "plan_type": "regular",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Regular Plan Growth",
+                    "amfi_code": "SIF-183",
+                    "isin_code": "INF2VOA30045",
+                    "rta_code": null
+                }
+            ],
+            "idcw": {
+                "payout": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "payout",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Payout",
+                        "amfi_code": "SIF-184",
+                        "isin_code": "INF2VOA30060",
+                        "rta_code": null
+                    }
+                ],
+                "reinvestment": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Reinvestment",
+                        "amfi_code": "SIF-184",
+                        "isin_code": "INF2VOA30052",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        },
+        "direct": {
+            "growth": [
+                {
+                    "plan_type": "direct",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Direct Plan Growth",
+                    "amfi_code": "SIF-181",
+                    "isin_code": "INF2VOA30011",
+                    "rta_code": null
+                }
+            ],
+            "idcw": {
+                "payout": [
+                    {
+                        "plan_type": "direct",
+                        "option": "idcw",
+                        "sub_option": "payout",
+                        "time_period": null,
+                        "name": "Direct Plan Idcw - Payout",
+                        "amfi_code": "SIF-182",
+                        "isin_code": "INF2VOA30037",
+                        "rta_code": null
+                    }
+                ],
+                "reinvestment": [
+                    {
+                        "plan_type": "direct",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Direct Plan Idcw - Reinvestment",
+                        "amfi_code": "SIF-182",
+                        "isin_code": "INF2VOA30029",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        }
+    },
+    "fund_managers": [
+        {
+            "name": "Mr. Dwaipayan Ray",
+            "type": "Comanage",
+            "from": "2026-11-04",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Mr. Ravneet Singh",
+            "type": "Comanage",
+            "from": "2026-11-04",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Mr. Ashish Jain",
+            "type": "Comanage",
+            "from": "2026-11-04",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Mr. Ramesh S",
+            "type": "Comanage",
+            "from": "2026-11-04",
+            "to": null,
+            "role_or_portion": null
+        }
+    ],
+    "investment_limits": {
+        "minimum_application_amount": "Rs. 1000000",
+        "application_multiple": "Re. 1",
+        "minimum_additional_amount": "Rs. 1000",
+        "additional_multiple": "Re. 1",
+        "minimum_redemption_amount": "Not Applicable",
+        "minimum_redemption_units": "There will be no minimum redemption criterion for Unit based redemption",
+        "minimum_balance_amount": "Rs. 1000000",
+        "minimum_balance_units": "Not Applicable",
+        "maximum_investment_amount": "Not Applicable"
+    },
+    "switch_details": {
+        "minimum_switch_amount": "Rs. 1000000",
+        "minimum_switch_units": "Not Applicable",
+        "switch_multiple_amount": "Re. 1",
+        "switch_multiple_units": "Not Applicable",
+        "maximum_switch_amount": "Not Applicable",
+        "maximum_switch_units": "Not Applicable"
+    },
+    "systematic_investment_plans": {
+        "frequency": "SIP : Weekly / Fortnightly / Monthly / Quarterly\nSTP : Weekly / Monthly / Quarterly\nSWP : Monthly / Quarterly / Half Yearly / Yearly",
+        "minimum_amount": "Rs. 1000",
+        "in_multiples_of": "Re. 1",
+        "minimum_installments": "SIP & STP : 6 Instalments\nSWP : 2 Instalments",
+        "dates": "SIP \nWeekly - Any day (Monday to Friday)* (If no day is selected Monday will be the default day)\nFortnightly - 1st and 16th day of each month, as applicable* (1st and 16th of the month will be the default date)\nMonthly & Quarterly - Any date (1st to 28th of the month)* (10th will be the default day)\n\nSTP : \nWeekly - Any Day from Monday to Friday; Monday will be the default day. \nMonthly & Quarterly - Any Date of every month (between 1st & 28th); 10th of the month will be the default option\n\nSWP : \nAll frequency : between 1st & 28th",
+        "maximum_amount": "Not Applicable"
+    },
+    "expenses_and_loads": {
+        "exit_load": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV.\nIf the units are redeemed/switched out after 30 days from the date of allotment – Nil",
+        "actual_expense": null,
+        "stated_maximum_expense": "Regular Plan: 2.08, Direct Plan:0.90"
+    },
+    "special_facilities": {
+        "swing_pricing": "Not Applicable",
+        "side_pocketing": "As Applicable."
+    },
+    "amc_details": {
+        "sif_name": "Eminence SIF",
+        "amc_website": "https://www.alphagrepmf.ai/home",
+        "scheme_bonus": null
+    },
+    "exit_load": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV.\nIf the units are redeemed/switched out after 30 days from the date of allotment – Nil",
+    "registrar": "Computer Age Management Services Limited (CAMS)",
+    "custodian": "SBI SG GLOBAL SECURITIES SERVICES PRIVATE LIMITED",
+    "auditor": "B S R & Co. LLP",
+    "sif_name": "Eminence SIF",
+    "scheme_id": "S-39",
+    "sif_id": "86",
+    "documents": {
+        "scheme_id": "S-39",
+        "info_pdf_url": "https://portal.amfiindia.com/spages/S-39.pdf",
+        "summary_pdf_url": "https://portal.amfiindia.com/spages/SSD_S-39.pdf",
+        "summary_xls_url": "https://portal.amfiindia.com/spages/SSD_S-39.xls",
+        "summary_xml_url": "https://portal.amfiindia.com/spages/SSD_S-39.xml"
+    }
+}
