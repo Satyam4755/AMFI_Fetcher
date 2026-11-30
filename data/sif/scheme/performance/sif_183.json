@@ -1,8 +1,8 @@
 {
     "sif_code": "SIF-183",
     "returns": {
-        "1_day": -0.52,
-        "1_week": -0.73,
+        "1_day": 0.1,
+        "1_week": -0.1,
         "1_month": null,
         "3_month": null,
         "6_month": null,
@@ -12,10 +12,10 @@
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": -0.86
+        "since_launch": -0.23
     },
     "monthly_returns": {
-        "2026-11": -0.86
+        "2026-11": -0.23
     },
-    "last_updated": "2026-11-29T03:10:02Z"
+    "last_updated": "2026-11-30T03:38:38Z"
 }
