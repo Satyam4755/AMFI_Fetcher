@@ -1,20 +1,21 @@
 {
     "sif_code": "SIF-8",
     "returns": {
-        "1_day": 0.54,
-        "1_week": 0.98,
-        "1_month": 3.5,
-        "3_month": 16.94,
-        "6_month": 24.39,
-        "1_year": 29.53,
+        "1_day": -0.71,
+        "1_week": -0.21,
+        "1_month": 2.17,
+        "3_month": 14.58,
+        "6_month": 23.16,
+        "1_year": 28.61,
         "2_year": null,
         "3_year": null,
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 29.77
+        "since_launch": 28.85
     },
     "monthly_returns": {
+        "2026-12": 0.0,
         "2026-11": 2.89,
         "2026-10": -3.71,
         "2026-09": 16.29,
@@ -27,5 +28,5 @@
         "2025-11": -0.06,
         "2025-10": -0.19
     },
-    "last_updated": "2026-12-01T11:05:38Z"
+    "last_updated": "2026-12-02T17:43:56Z"
 }

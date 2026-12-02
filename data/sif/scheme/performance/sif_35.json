@@ -1,20 +1,21 @@
 {
     "sif_code": "SIF-35",
     "returns": {
-        "1_day": 0.94,
-        "1_week": 1.58,
-        "1_month": 8.31,
-        "3_month": 3.08,
-        "6_month": 11.17,
+        "1_day": -0.72,
+        "1_week": 0.19,
+        "1_month": 6.35,
+        "3_month": 3.44,
+        "6_month": 10.88,
         "1_year": null,
         "2_year": null,
         "3_year": null,
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 9.59
+        "since_launch": 8.8
     },
     "monthly_returns": {
+        "2026-12": 0.0,
         "2026-11": 7.12,
         "2026-10": -1.04,
         "2026-09": -2.6,
@@ -26,5 +27,5 @@
         "2026-03": -6.39,
         "2026-02": -0.68
     },
-    "last_updated": "2026-12-01T11:05:39Z"
+    "last_updated": "2026-12-02T17:43:57Z"
 }
