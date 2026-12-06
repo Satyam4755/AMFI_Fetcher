@@ -1,0 +1,212 @@
+{
+    "sebi_code": "HSIF/I/H/HLSF/26/10/0001/HDFC",
+    "scheme_name": "H-SIF Hybrid Long-Short Fund  BSE Scrip Code/ NSE Symbol: << shall be updated at the time of listing of units of Investment Strategy >>",
+    "fund_name": "H-SIF Hybrid Long-Short Fund  BSE Scrip Code/ NSE Symbol: << shall be updated at the time of listing of units of Investment Strategy >>",
+    "scheme_type": "An Interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.",
+    "fund_type": "An Interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.",
+    "category": "Hybrid Long-Short Fund",
+    "riskometer_at_launch": "RISK LEVEL 2",
+    "riskometer_as_on_date": "RISK LEVEL 2",
+    "potential_risk_class": "Not Applicable",
+    "scheme_objective": "To generate income and capital appreciation by investing across fixed income instruments, equity and equity related instruments including limited short exposure in equity and debt through derivatives. There is no assurance that the investment objective of the Investment Strategy will be achieved.",
+    "face_value": "Rs. 10",
+    "nfo_open_date": "2026-11-13",
+    "nfo_close_date": "2026-11-27",
+    "allotment_date": "2026-12-01",
+    "reopen_date": "2026-12-08",
+    "maturity_date": null,
+    "benchmark_tier_1": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+    "benchmark_tier_2": "Not applicable",
+    "asset_allocation": [
+        {
+            "allocation_type": "Equity and Equity related instruments^ including units of Equity Oriented Mutual Funds and Exchange Traded Funds",
+            "minimum_percentage": 25,
+            "maximum_percentage": 75
+        },
+        {
+            "allocation_type": "Debt and Money Market Instruments^ including Units of Debt Oriented Mutual Fund schemes and Exchange Traded Funds",
+            "minimum_percentage": 25,
+            "maximum_percentage": 75
+        },
+        {
+            "allocation_type": "Units of InvITs",
+            "minimum_percentage": 0,
+            "maximum_percentage": 20
+        },
+        {
+            "allocation_type": "^Unhedged short position can be up to 25% of net assets and derivatives exposure can be",
+            "minimum_percentage": 0,
+            "maximum_percentage": 100
+        },
+        {
+            "allocation_type": "For detailed asset allocation, refer Investment Strategy Information Document (ISID) available on the website",
+            "minimum_percentage": null,
+            "maximum_percentage": null
+        }
+    ],
+    "listing_details": "The units of the respective Plans under the Investment Strategy will be listed on NSE and BSE.",
+    "plans": {
+        "regular": {
+            "growth": [
+                {
+                    "plan_type": "regular",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Regular Plan Growth",
+                    "amfi_code": "SIF-192",
+                    "isin_code": "INF179K30029",
+                    "rta_code": "HYBLONGSHS"
+                }
+            ],
+            "idcw": {
+                "payout": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "payout",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Payout",
+                        "amfi_code": "SIF-191",
+                        "isin_code": "INF179K30052",
+                        "rta_code": null
+                    }
+                ],
+                "reinvestment": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Reinvestment",
+                        "amfi_code": "SIF-191",
+                        "isin_code": "INF179K30060",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        },
+        "direct": {
+            "growth": [
+                {
+                    "plan_type": "direct",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Direct Plan Growth",
+                    "amfi_code": "SIF-194",
+                    "isin_code": "INF179K30011",
+                    "rta_code": null
+                }
+            ],
+            "idcw": {
+                "payout": [],
+                "reinvestment": [
+                    {
+                        "plan_type": "direct",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Direct Plan Idcw - Reinvestment",
+                        "amfi_code": "SIF-193",
+                        "isin_code": "INF179K30037",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        }
+    },
+    "fund_managers": [
+        {
+            "name": "Mr. Anil Bamboli",
+            "type": "(For Debt instruments)",
+            "from": "2026-12-01",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Ihab Dalwai",
+            "type": "(For Equity instruments)",
+            "from": "2026-12-01",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Paul S Parampreet",
+            "type": "(For Equity instruments)",
+            "from": "2026-12-01",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Gopal Agrawal",
+            "type": "Fund Manager for Overseas Investments",
+            "from": "2026-12-01",
+            "to": null,
+            "role_or_portion": null
+        }
+    ],
+    "investment_limits": {
+        "minimum_application_amount": "Rs. 10,00,000/-\nMinimum amount for accredited investor: Rs. 10,000/-",
+        "application_multiple": "Re. 1/- thereafter",
+        "minimum_additional_amount": "Rs. 5,000/-",
+        "additional_multiple": "Re. 1/- thereafter",
+        "minimum_redemption_amount": "The redemption/switch out amount will be subject to compliance with provisions mentioned under “Minimum investment threshold”. Aggregate investment by an investor across all investment strategies offered by H-SIF, at the Permanent Account Number (‘PAN’) level and holding-pattern level, shall not be less than Rs.10,00,000/-.",
+        "minimum_redemption_units": "No minimum redemption criterion for Unit based redemption",
+        "minimum_balance_amount": "For SWP: The minimum balance after each withdrawal should be at least Rs. 10,00,000/-. For STP: The minimum balance after every systematic transfer out instalment should be at least Rs. 10,00,000/-.",
+        "minimum_balance_units": "There is no minimum balance amount in units requirement.",
+        "maximum_investment_amount": "Not Applicable"
+    },
+    "switch_details": {
+        "minimum_switch_amount": "Rs. 10,00,000/-\nMinimum amount for accredited investor: Rs. 10,000/-",
+        "minimum_switch_units": "Not Applicable",
+        "switch_multiple_amount": "Re. 1/-",
+        "switch_multiple_units": "N.A",
+        "maximum_switch_amount": "Switch in: Not Applicable\nSwitch out: Not applicable.",
+        "maximum_switch_units": "Switch in: Not Applicable\nSwitch out: Not applicable."
+    },
+    "systematic_investment_plans": {
+        "frequency": "For Systematic Investmet Plan (SIP) Daily, Weekly, Monthly, Quarterly, Half Yearly and Yearly\nFor Systematic Investmet Plan (SIP) Daily, Weekly, Monthly, Quarterly, Half Yearly and Yearly  For  Systematic Withdrawal Advantage Plan (SWAP) Fixed SWAP - Monthly, Quarterly, Half Yearly, Yearly Variable SWAP - Quarterly, Half Yearly, Yearly   For Sytematic Transfer Plan (STP) - Daily, Weekly, Monthly, Quarterly",
+        "minimum_amount": "For SIP:\nDSIP - Rs 5,000, WSIP, FSIP, MSIP - Rs 10,000, Quarterly - Rs. 20,000, Half-Yearly - Rs 50,000, Yearly - Rs 1,00,000 and above",
+        "in_multiples_of": "For SIP Re. 1/- thereafter",
+        "minimum_installments": "For SIP:  \nMinimum number of installments under DSIP, WSIP, FSIP, MSIP - 6  \nMinimum number of Installments under QSIP - 4\nMinimum number of Installments under HSIP - 2\nMinimum number of Installments under YSIP - 1",
+        "dates": "SIP, SWP, STP: Not Applicable",
+        "maximum_amount": "SIP, SWP, STP: Not Applicable"
+    },
+    "expenses_and_loads": {
+        "exit_load": "• In respect of each purchase / switch-in of Units, an Exit Load of 0.50% is payable if Units are redeemed/ switched-out on or before 90 days from the date of allotment.\n•No Exit Load is payable if Units are redeemed / switched-out after 90 days from the date of allotment.",
+        "actual_expense": null,
+        "stated_maximum_expense": "Not Applicable"
+    },
+    "special_facilities": {
+        "swing_pricing": "Not applicable",
+        "side_pocketing": "Currently, the Investment Strategy does not have a segregated portfolio. However, the Investment Strategy has enabling provisions to create a segregated portfolio(s) under certain circumstances. For Details, kindly refer SAI."
+    },
+    "amc_details": {
+        "sif_name": "H-SIF",
+        "amc_website": "https://www.hdfcfund.com",
+        "scheme_bonus": "NA"
+    },
+    "exit_load": "• In respect of each purchase / switch-in of Units, an Exit Load of 0.50% is payable if Units are redeemed/ switched-out on or before 90 days from the date of allotment.\n•No Exit Load is payable if Units are redeemed / switched-out after 90 days from the date of allotment.",
+    "registrar": "Computer Age Management Services Limited",
+    "custodian": "ICICI Bank Limited",
+    "auditor": "S.R. Batliboi & Co. LLP – Chartered Accountants",
+    "sif_name": "H-SIF",
+    "scheme_id": "S-41",
+    "sif_id": "9",
+    "documents": {
+        "scheme_id": "S-41",
+        "info_pdf_url": "https://portal.amfiindia.com/spages/S-41.pdf",
+        "summary_pdf_url": "https://portal.amfiindia.com/spages/SSD_S-41.pdf",
+        "summary_xls_url": "https://portal.amfiindia.com/spages/SSD_S-41.xls",
+        "summary_xml_url": "https://portal.amfiindia.com/spages/SSD_S-41.xml"
+    }
+}
