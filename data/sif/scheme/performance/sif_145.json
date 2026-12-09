@@ -1,10 +1,10 @@
 {
     "sif_code": "SIF-145",
     "returns": {
-        "1_day": 0.28,
+        "1_day": 0.0,
         "1_week": 0.07,
         "1_month": 1.43,
-        "3_month": 2.94,
+        "3_month": 3.05,
         "6_month": null,
         "1_year": null,
         "2_year": null,
@@ -22,5 +22,5 @@
         "2026-08": 1.28,
         "2026-07": 1.2
     },
-    "last_updated": "2026-12-08T07:50:01Z"
+    "last_updated": "2026-12-09T06:58:36Z"
 }
