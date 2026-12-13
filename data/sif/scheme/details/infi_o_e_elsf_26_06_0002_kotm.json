@@ -1,0 +1,211 @@
+{
+    "sebi_code": "INFI/O/E/ELSF/26/06/0002/KOTM",
+    "scheme_name": "Infinity Equity Long-Short Fund",
+    "fund_name": "Infinity Equity Long-Short Fund",
+    "scheme_type": "An open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments.",
+    "fund_type": "An open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments.",
+    "category": "Equity Long-Short Fund",
+    "riskometer_at_launch": "Risk Band Level 3",
+    "riskometer_as_on_date": "Risk Band Level 3",
+    "potential_risk_class": "NA",
+    "scheme_objective": "To generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments that may employ limited short positions via derivatives to potentially improve return outcomes and manage portfolio risks more effectively.\n\nThere is no assurance that the investment objective of the Investment strategy will be achieved.",
+    "face_value": "10",
+    "nfo_open_date": "2026-11-17",
+    "nfo_close_date": "2026-12-01",
+    "allotment_date": "2026-12-07",
+    "reopen_date": "2026-12-10",
+    "maturity_date": null,
+    "benchmark_tier_1": "NIFTY 100 Total Return Index",
+    "benchmark_tier_2": "NA",
+    "asset_allocation": [
+        {
+            "allocation_type": "Investment in equity and equity related instruments* (including unhedged short exposure) ^",
+            "minimum_percentage": 80,
+            "maximum_percentage": 100
+        },
+        {
+            "allocation_type": "Investments in Debt & Money Market Instruments",
+            "minimum_percentage": 0,
+            "maximum_percentage": 20
+        },
+        {
+            "allocation_type": "Investments in InvITs",
+            "minimum_percentage": 0,
+            "maximum_percentage": 20
+        },
+        {
+            "allocation_type": "^Short exposure through unhedged derivative positions in equity and equity related instruments will be up to 25% of net Asset",
+            "minimum_percentage": null,
+            "maximum_percentage": null
+        }
+    ],
+    "listing_details": "Not Applicable",
+    "plans": {
+        "regular": {
+            "growth": [
+                {
+                    "plan_type": "regular",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Regular Plan Growth",
+                    "amfi_code": "SIF-197",
+                    "isin_code": "INF174K30103",
+                    "rta_code": "IELS"
+                }
+            ],
+            "idcw": {
+                "payout": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "payout",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Payout",
+                        "amfi_code": null,
+                        "isin_code": "INF174K30111",
+                        "rta_code": null
+                    }
+                ],
+                "reinvestment": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Reinvestment",
+                        "amfi_code": "SIF-199",
+                        "isin_code": "INF174K30129",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        },
+        "direct": {
+            "growth": [
+                {
+                    "plan_type": "direct",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Direct Plan Growth",
+                    "amfi_code": "SIF-196",
+                    "isin_code": "INF174K30079",
+                    "rta_code": null
+                }
+            ],
+            "idcw": {
+                "payout": [
+                    {
+                        "plan_type": "direct",
+                        "option": "idcw",
+                        "sub_option": "payout",
+                        "time_period": null,
+                        "name": "Direct Plan Idcw - Payout",
+                        "amfi_code": null,
+                        "isin_code": "INF174K30087",
+                        "rta_code": null
+                    }
+                ],
+                "reinvestment": [
+                    {
+                        "plan_type": "direct",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Direct Plan Idcw - Reinvestment",
+                        "amfi_code": "SIF-198",
+                        "isin_code": "INF174K30095",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        }
+    },
+    "fund_managers": [
+        {
+            "name": "Mr. Kalpesh Jain",
+            "type": "Mr. Kalpesh Jain and Mr Rohit Tandon will be the fund manager for Equity and Overseas investment of the SIF Investment Strategy.",
+            "from": "2026-12-07",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Mr. Rohit Tandon",
+            "type": "Mr. Abhishek Bisen will be the Fund Manager for debt and money market investment of the SIF Investment Strategy.",
+            "from": "2026-12-07",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Mr. Abhishek Bisen",
+            "type": "Mr. Abhishek Bisen will be the Fund Manager for debt and money market investment of the SIF Investment Strategy.",
+            "from": "2026-12-07",
+            "to": null,
+            "role_or_portion": null
+        }
+    ],
+    "investment_limits": {
+        "minimum_application_amount": "•\tMinimum amount for other than accredited investor: INR10,00,000/- and in multiples of Re. 1/- thereafter (across all investment strategies offered by the Infinity SIF at the PAN level)\n•\tMinimum amount for accredited investor: INR 1,00,000/- and in multiples of Re. 1/- thereafter.",
+        "application_multiple": "In Multiples of Re. 1/- thereafter.",
+        "minimum_additional_amount": "INR 10,000/- and in multiples of Re. 1 thereafter.",
+        "additional_multiple": "In multiples of Re. 1 thereafter.",
+        "minimum_redemption_amount": "INR 10,000/- and in multiples of Re. 1 thereafter /- or all units, whichever is lower.\n\nMinimum Investment Threshold:\n• Aggregate investment by an investor across all investment strategies offered by Infinity SIF, at the Permanent Account Number (‘PAN’) level, shall not be less than Rs.10,00,000/-.",
+        "minimum_redemption_units": "INR 10,000/- and in multiples of Re. 1 thereafter /- or all units, whichever is lower.",
+        "minimum_balance_amount": "NA",
+        "minimum_balance_units": "NA",
+        "maximum_investment_amount": "NA"
+    },
+    "switch_details": {
+        "minimum_switch_amount": "Switch Out Amount - INR 10,000/- and in multiples of Re. 1 thereafter /- or all units, whichever is lower.",
+        "minimum_switch_units": "NA",
+        "switch_multiple_amount": "NA",
+        "switch_multiple_units": "NA",
+        "maximum_switch_amount": "NA",
+        "maximum_switch_units": "NA"
+    },
+    "systematic_investment_plans": {
+        "frequency": "SIP - Daily, Weekly, Monthly, Quarterly, Half-yearly and Anually\nSWP -Weekly, Fortnightly, Monthly, quarterly\nSTP - Daily, weekly, Fortnightly, Monthly, quarterly",
+        "minimum_amount": "SIP - INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]\nSWP - INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]\nSTP - INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]",
+        "in_multiples_of": "In multiples of Re. 1 thereafter.",
+        "minimum_installments": "SIP - INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]\nSWP - INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]\nSTP - INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]",
+        "dates": "SIP - Any date from 1st to 31st\nSWP - Monday , Wednesday as per redemption dates\nSTP - Monday , Wednesday as per redemption dates",
+        "maximum_amount": "Not Applicable"
+    },
+    "expenses_and_loads": {
+        "exit_load": "For redemption / switch out on or before completion of 30 days from the date of allotment of units: 0.5%\nFor redemption / switch out after completion of 30 days from the date of allotment of units: Nil",
+        "actual_expense": null,
+        "stated_maximum_expense": null
+    },
+    "special_facilities": {
+        "swing_pricing": "NA",
+        "side_pocketing": "Segregation of portfolio has been enabled in the strategy."
+    },
+    "amc_details": {
+        "sif_name": "Infinity SIF",
+        "amc_website": "https://www.kotakmf.com",
+        "scheme_bonus": null
+    },
+    "exit_load": "For redemption / switch out on or before completion of 30 days from the date of allotment of units: 0.5%\nFor redemption / switch out after completion of 30 days from the date of allotment of units: Nil",
+    "registrar": "Computer Age Management Services  Limited (‘CAMS’)",
+    "custodian": "Deutsche Bank A G, Mumbai & Standard Chartered Bank",
+    "auditor": "S. R. Batliboi & Co. LLP",
+    "sif_name": "Infinity SIF",
+    "scheme_id": "S-43",
+    "sif_id": "17",
+    "documents": {
+        "scheme_id": "S-43",
+        "info_pdf_url": "https://portal.amfiindia.com/spages/S-43.pdf",
+        "summary_pdf_url": "https://portal.amfiindia.com/spages/SSD_S-43.pdf",
+        "summary_xls_url": "https://portal.amfiindia.com/spages/SSD_S-43.xls",
+        "summary_xml_url": "https://portal.amfiindia.com/spages/SSD_S-43.xml"
+    }
+}
