@@ -6,7 +6,7 @@
     "fund_type": "An open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments",
     "category": "Equity Oriented Investment Strategy: Equity Long-Short Fund",
     "riskometer_at_launch": "Risk Band level 5",
-    "riskometer_as_on_date": "Risk Band level 2",
+    "riskometer_as_on_date": "Risk Band level 5",
     "potential_risk_class": "Not Applicable",
     "scheme_objective": "The investment objective of the Investment Strategy is to generate long term capital appreciation by investing predominantly in listed equity and equity related instruments while selectively employing tactical short positions through derivatives to provide risk-adjusted returns across market cycles. However, there is no assurance that the investment objective of the Investment Strategy will be achieved.",
     "face_value": "10",
@@ -201,7 +201,7 @@
     "expenses_and_loads": {
         "exit_load": "Exit Load of 0.5% payable if units are redeemed/switched out up to 3 months from the date \nof allotment. Nil if units are redeemed/switched out after 3 months from the date of allotment.\nRedemption /Switch-Out of Units would be done on First in First Out Basis (FIFO).",
         "actual_expense": null,
-        "stated_maximum_expense": "Regular: 4.99, Direct: 2.87"
+        "stated_maximum_expense": "Regular: 4.02, Direct: 1.90"
     },
     "special_facilities": {
         "swing_pricing": "Not Applicable",

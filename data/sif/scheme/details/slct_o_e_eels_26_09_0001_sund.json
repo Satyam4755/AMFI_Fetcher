@@ -1,0 +1,211 @@
+{
+    "sebi_code": "SLCT/O/E/EELS/26/09/0001/SUND",
+    "scheme_name": "Select Equity Ex-Top 100 Long-Short Fund",
+    "fund_name": "Select Equity Ex-Top 100 Long-Short Fund",
+    "scheme_type": "An open-ended equity investment strategy investing in equity and equity related instruments, with the flexibility to include limited short exposure in equity through derivative instruments of Ex - top 100 stocks",
+    "fund_type": "An open-ended equity investment strategy investing in equity and equity related instruments, with the flexibility to include limited short exposure in equity through derivative instruments of Ex - top 100 stocks",
+    "category": "Equity Ex-Top 100 Long-Short Fund",
+    "riskometer_at_launch": "High Risk",
+    "riskometer_as_on_date": "High Risk",
+    "potential_risk_class": "NA",
+    "scheme_objective": "To generate capital appreciation in the long term by predominantly investing in equity and equity related securities of Ex – top 100 companies. The Investment Strategy may also invest in various derivative instruments, including short exposure through unhedged derivative positions in equity and equity related instruments of Ex – top 100 stocks upto 25%.\nThere is no assurance that the investment objective of the Investment strategy will be achieved.",
+    "face_value": "Rs. 10/-",
+    "nfo_open_date": "2026-10-21",
+    "nfo_close_date": "2026-11-04",
+    "allotment_date": "2026-11-06",
+    "reopen_date": "2026-11-11",
+    "maturity_date": null,
+    "benchmark_tier_1": "Nifty MidSmall Cap 400 TRI",
+    "benchmark_tier_2": "NA",
+    "asset_allocation": [
+        {
+            "allocation_type": "Equity and Equity related securities (including REITs) of Ex- Top 100* companies (including up to 25% in Unhedged short exposure through derivative instruments)",
+            "minimum_percentage": 65,
+            "maximum_percentage": 100
+        },
+        {
+            "allocation_type": "Other Equity and Equity related securities",
+            "minimum_percentage": 0,
+            "maximum_percentage": 35
+        },
+        {
+            "allocation_type": "Debt & Money Market instruments and Units of Debt Oriented Mutual Funds",
+            "minimum_percentage": 0,
+            "maximum_percentage": 35
+        },
+        {
+            "allocation_type": "Units issued by InvITs",
+            "minimum_percentage": 0,
+            "maximum_percentage": 10
+        }
+    ],
+    "listing_details": "Unlisted",
+    "plans": {
+        "regular": {
+            "growth": [
+                {
+                    "plan_type": "regular",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Regular Plan Growth",
+                    "amfi_code": "SIF-185",
+                    "isin_code": "INF903J30065",
+                    "rta_code": "ET"
+                }
+            ],
+            "idcw": {
+                "payout": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "payout",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Payout",
+                        "amfi_code": null,
+                        "isin_code": "INF903J30057",
+                        "rta_code": null
+                    }
+                ],
+                "reinvestment": [
+                    {
+                        "plan_type": "regular",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Regular Plan Idcw - Reinvestment",
+                        "amfi_code": null,
+                        "isin_code": "INF903J30040",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        },
+        "direct": {
+            "growth": [
+                {
+                    "plan_type": "direct",
+                    "option": "growth",
+                    "sub_option": null,
+                    "time_period": null,
+                    "name": "Direct Plan Growth",
+                    "amfi_code": null,
+                    "isin_code": "INF903J30032",
+                    "rta_code": null
+                }
+            ],
+            "idcw": {
+                "payout": [
+                    {
+                        "plan_type": "direct",
+                        "option": "idcw",
+                        "sub_option": "payout",
+                        "time_period": null,
+                        "name": "Direct Plan Idcw - Payout",
+                        "amfi_code": null,
+                        "isin_code": "INF903J30024",
+                        "rta_code": null
+                    }
+                ],
+                "reinvestment": [
+                    {
+                        "plan_type": "direct",
+                        "option": "idcw",
+                        "sub_option": "reinvestment",
+                        "time_period": null,
+                        "name": "Direct Plan Idcw - Reinvestment",
+                        "amfi_code": null,
+                        "isin_code": "INF903J30016",
+                        "rta_code": null
+                    }
+                ],
+                "transfer": [],
+                "time_period": [],
+                "unknown": []
+            },
+            "unresolved": []
+        }
+    },
+    "fund_managers": [
+        {
+            "name": "Mr. Madanagopal Ramu",
+            "type": "Comanage",
+            "from": "2026-10-21",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Mr. Sandeep Agarwal",
+            "type": "Comanage",
+            "from": "2026-10-21",
+            "to": null,
+            "role_or_portion": null
+        },
+        {
+            "name": "Mr. Shalav Saket",
+            "type": "Comanage",
+            "from": "2026-10-21",
+            "to": null,
+            "role_or_portion": null
+        }
+    ],
+    "investment_limits": {
+        "minimum_application_amount": "Minimum of Rs. 10,00,000/- and in multiples of Re. 1/- thereafter.\nMinimum amount for accredited investor: Rs. 1,00,000 and in multiples of Re. 1/- thereafter.",
+        "application_multiple": "Rs. 10,00,000/-",
+        "minimum_additional_amount": "Rs. 1,000/-",
+        "additional_multiple": "1",
+        "minimum_redemption_amount": "Not Applicable",
+        "minimum_redemption_units": "Not Applicable",
+        "minimum_balance_amount": "Not Applicable",
+        "minimum_balance_units": null,
+        "maximum_investment_amount": "Rs.9999999999"
+    },
+    "switch_details": {
+        "minimum_switch_amount": "Not Applicable",
+        "minimum_switch_units": null,
+        "switch_multiple_amount": "Not Applicable",
+        "switch_multiple_units": "Not Applicable",
+        "maximum_switch_amount": "Rs.9999999999",
+        "maximum_switch_units": "Not Applicable"
+    },
+    "systematic_investment_plans": {
+        "frequency": "SIP: Monthly; STP: Monthly; SWP: Monthly",
+        "minimum_amount": "SIP: Monthly; STP: Monthly; SWP: Monthly",
+        "in_multiples_of": "1",
+        "minimum_installments": "Monthly: 6 Instalments",
+        "dates": "Any Day (1st to 31st), Weekly (All Working days)",
+        "maximum_amount": "Rs.9999999999"
+    },
+    "expenses_and_loads": {
+        "exit_load": "If the units are redeemed/switched out on or before 1 year from the date of allotment – 1% of the applicable NAV.\nIf the units are redeemed/switched out after 1 year from the date of allotment – Nil",
+        "actual_expense": null,
+        "stated_maximum_expense": "Regular 5.48, Direct 3.50"
+    },
+    "special_facilities": {
+        "swing_pricing": "Not Applicable",
+        "side_pocketing": "Enabled"
+    },
+    "amc_details": {
+        "sif_name": "Select SIF",
+        "amc_website": "https://www.sundarammutual.com",
+        "scheme_bonus": null
+    },
+    "exit_load": "If the units are redeemed/switched out on or before 1 year from the date of allotment – 1% of the applicable NAV.\nIf the units are redeemed/switched out after 1 year from the date of allotment – Nil",
+    "registrar": "KFin Technologies Limited",
+    "custodian": "HDFC Bank Limited",
+    "auditor": "R.G.N.PRICE & CO",
+    "sif_name": "Select SIF",
+    "scheme_id": "S-40",
+    "sif_id": "33",
+    "documents": {
+        "scheme_id": "S-40",
+        "info_pdf_url": "https://portal.amfiindia.com/spages/S-40.pdf",
+        "summary_pdf_url": "https://portal.amfiindia.com/spages/SSD_S-40.pdf",
+        "summary_xls_url": "https://portal.amfiindia.com/spages/SSD_S-40.xls",
+        "summary_xml_url": "https://portal.amfiindia.com/spages/SSD_S-40.xml"
+    }
+}

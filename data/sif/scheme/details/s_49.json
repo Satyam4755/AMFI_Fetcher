@@ -1,16 +1,16 @@
 {
     "sebi_code": null,
-    "scheme_name": "Select Equity Ex-Top 100 Long-Short Fund",
-    "fund_name": "Select Equity Ex-Top 100 Long-Short Fund",
+    "scheme_name": "WSIF Hybrid Long-Short Fund",
+    "fund_name": "WSIF Hybrid Long-Short Fund",
     "scheme_type": "Open Ended",
     "fund_type": "Open Ended",
-    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
     "riskometer_at_launch": null,
     "riskometer_as_on_date": null,
     "potential_risk_class": null,
-    "scheme_objective": "An open-ended equity investment strategy investing in equity and equity related instruments, with the flexibility to include limited short exposure in equity through derivative instruments of Ex - top 100 stocks",
+    "scheme_objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies and fixed income investments.\nThere is no assurance that the investment objective of the Investment strategy will be achieved.",
     "face_value": null,
-    "nfo_open_date": "2026-10-20",
+    "nfo_open_date": "2027-01-05",
     "nfo_close_date": null,
     "allotment_date": null,
     "reopen_date": null,
@@ -72,7 +72,7 @@
         "maximum_amount": null
     },
     "expenses_and_loads": {
-        "exit_load": "Exit Load:\n- If the units are redeemed/ switched out on or before 1 year from the date of allotment – 1% of the applicable NAV.\n- If the units are redeemed/switched out after 1 year from the date of allotment – Nil",
+        "exit_load": "Entry Load: NIL\nExit Load: NIL",
         "actual_expense": null,
         "stated_maximum_expense": null
     },
@@ -81,22 +81,22 @@
         "side_pocketing": null
     },
     "amc_details": {
-        "sif_name": "Select SIF",
-        "amc_website": "https://www.sundarammutual.com",
+        "sif_name": "WSIF",
+        "amc_website": "https://www.wealthcompanyamc.in",
         "scheme_bonus": null
     },
-    "exit_load": "Exit Load:\n- If the units are redeemed/ switched out on or before 1 year from the date of allotment – 1% of the applicable NAV.\n- If the units are redeemed/switched out after 1 year from the date of allotment – Nil",
+    "exit_load": "Entry Load: NIL\nExit Load: NIL",
     "registrar": null,
     "custodian": null,
     "auditor": null,
-    "sif_name": "Select SIF",
-    "scheme_id": "S-40",
-    "sif_id": "33",
+    "sif_name": "WSIF",
+    "scheme_id": "S-49",
+    "sif_id": "83",
     "documents": {
-        "scheme_id": "S-40",
-        "info_pdf_url": "https://portal.amfiindia.com/spages/S-40.pdf",
-        "summary_pdf_url": "https://portal.amfiindia.com/spages/SSD_S-40.pdf",
-        "summary_xls_url": "https://portal.amfiindia.com/spages/SSD_S-40.xls",
-        "summary_xml_url": "https://portal.amfiindia.com/spages/SSD_S-40.xml"
+        "scheme_id": "S-49",
+        "info_pdf_url": "https://portal.amfiindia.com/spages/S-49.pdf",
+        "summary_pdf_url": "https://portal.amfiindia.com/spages/SSD_S-49.pdf",
+        "summary_xls_url": "https://portal.amfiindia.com/spages/SSD_S-49.xls",
+        "summary_xml_url": "https://portal.amfiindia.com/spages/SSD_S-49.xml"
     }
 }

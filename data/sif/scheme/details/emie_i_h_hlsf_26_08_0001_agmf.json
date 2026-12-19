@@ -185,7 +185,7 @@
     "expenses_and_loads": {
         "exit_load": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV.\nIf the units are redeemed/switched out after 30 days from the date of allotment – Nil",
         "actual_expense": null,
-        "stated_maximum_expense": "Regular Plan: 2.08, Direct Plan:0.90"
+        "stated_maximum_expense": "Regular Plan: 1.73, Direct Plan: 0.55"
     },
     "special_facilities": {
         "swing_pricing": "Not Applicable",
