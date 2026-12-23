@@ -1,7 +1,7 @@
 {
     "sif_code": "SIF-201",
     "returns": {
-        "1_day": null,
+        "1_day": 0.0,
         "1_week": null,
         "1_month": null,
         "3_month": null,
@@ -17,5 +17,5 @@
     "monthly_returns": {
         "2026-12": 0.0
     },
-    "last_updated": "2026-12-22T03:27:08Z"
+    "last_updated": "2026-12-23T02:46:02Z"
 }
