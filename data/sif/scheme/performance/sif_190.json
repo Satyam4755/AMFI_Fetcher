@@ -1,9 +1,9 @@
 {
     "sif_code": "SIF-190",
     "returns": {
-        "1_day": 0.61,
-        "1_week": 0.54,
-        "1_month": 1.86,
+        "1_day": -0.42,
+        "1_week": -0.98,
+        "1_month": 1.43,
         "3_month": null,
         "6_month": null,
         "1_year": null,
@@ -12,11 +12,11 @@
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 2.06
+        "since_launch": 1.63
     },
     "monthly_returns": {
-        "2026-12": -0.72,
+        "2026-12": -1.13,
         "2026-11": 2.65
     },
-    "last_updated": "2026-12-24T02:52:48Z"
+    "last_updated": "2026-12-25T02:43:20Z"
 }
