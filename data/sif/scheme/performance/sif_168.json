@@ -1,8 +1,8 @@
 {
     "sif_code": "SIF-168",
     "returns": {
-        "1_day": -0.01,
-        "1_week": 0.05,
+        "1_day": 0.06,
+        "1_week": 0.17,
         "1_month": 0.54,
         "3_month": null,
         "6_month": null,
@@ -12,12 +12,12 @@
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 1.85
+        "since_launch": 1.91
     },
     "monthly_returns": {
-        "2026-12": 0.49,
+        "2026-12": 0.56,
         "2026-11": 1.19,
         "2026-10": 0.33
     },
-    "last_updated": "2026-12-28T02:17:50Z"
+    "last_updated": "2026-12-29T04:21:34Z"
 }

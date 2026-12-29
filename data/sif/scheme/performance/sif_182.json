@@ -1,7 +1,7 @@
 {
     "sif_code": "SIF-182",
     "returns": {
-        "1_day": -0.04,
+        "1_day": 0.05,
         "1_week": null,
         "1_month": null,
         "3_month": null,
@@ -12,10 +12,10 @@
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 0.11
+        "since_launch": 0.16
     },
     "monthly_returns": {
-        "2026-12": 0.11
+        "2026-12": 0.16
     },
-    "last_updated": "2026-12-28T02:17:50Z"
+    "last_updated": "2026-12-29T04:21:35Z"
 }
