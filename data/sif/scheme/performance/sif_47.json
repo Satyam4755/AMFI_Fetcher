@@ -1,7 +1,7 @@
 {
     "sif_code": "SIF-47",
     "returns": {
-        "1_day": 0.1,
+        "1_day": -0.03,
         "1_week": 0.22,
         "1_month": null,
         "3_month": null,
@@ -12,10 +12,10 @@
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 0.41
+        "since_launch": 0.38
     },
     "monthly_returns": {
-        "2026-12": 0.41
+        "2026-12": 0.38
     },
-    "last_updated": "2026-12-31T02:56:17Z"
+    "last_updated": "2027-01-01T03:02:19Z"
 }

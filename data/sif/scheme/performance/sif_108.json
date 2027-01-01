@@ -1,10 +1,10 @@
 {
     "sif_code": "SIF-108",
     "returns": {
-        "1_day": -1.58,
-        "1_week": -2.45,
-        "1_month": -3.42,
-        "3_month": 5.43,
+        "1_day": 1.14,
+        "1_week": -0.88,
+        "1_month": -2.32,
+        "3_month": 6.64,
         "6_month": null,
         "1_year": null,
         "2_year": null,
@@ -12,15 +12,15 @@
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 1.64
+        "since_launch": 2.8
     },
     "monthly_returns": {
-        "2026-12": -3.0,
+        "2026-12": -1.89,
         "2026-11": 8.78,
         "2026-10": -0.99,
         "2026-09": -4.19,
         "2026-08": -1.81,
         "2026-07": 1.64
     },
-    "last_updated": "2026-12-31T02:56:17Z"
+    "last_updated": "2027-01-01T03:02:20Z"
 }

@@ -1,7 +1,7 @@
 {
     "sif_code": "SIF-204",
     "returns": {
-        "1_day": -0.9,
+        "1_day": 0.8,
         "1_week": null,
         "1_month": null,
         "3_month": null,
@@ -12,10 +12,10 @@
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": -0.9
+        "since_launch": -0.1
     },
     "monthly_returns": {
-        "2026-12": -0.9
+        "2026-12": -0.1
     },
-    "last_updated": "2026-12-31T02:56:18Z"
+    "last_updated": "2027-01-01T03:02:20Z"
 }
