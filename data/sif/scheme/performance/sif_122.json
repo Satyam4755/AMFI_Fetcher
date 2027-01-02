@@ -1,20 +1,21 @@
 {
     "sif_code": "SIF-122",
     "returns": {
-        "1_day": 0.68,
-        "1_week": -0.05,
-        "1_month": -1.38,
-        "3_month": 0.44,
-        "6_month": 1.02,
+        "1_day": 0.21,
+        "1_week": 0.16,
+        "1_month": -1.18,
+        "3_month": 1.74,
+        "6_month": 0.5,
         "1_year": null,
         "2_year": null,
         "3_year": null,
         "5_year": null,
         "7_year": null,
         "10_year": null,
-        "since_launch": 7.09
+        "since_launch": 7.31
     },
     "monthly_returns": {
+        "2027-01": 0.0,
         "2026-12": -0.67,
         "2026-11": 8.36,
         "2026-10": -5.95,
@@ -23,5 +24,5 @@
         "2026-07": 1.38,
         "2026-06": 6.01
     },
-    "last_updated": "2027-01-01T03:02:20Z"
+    "last_updated": "2027-01-02T02:49:45Z"
 }
